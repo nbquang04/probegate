@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "probegate-qc-eval"
+version = "0.1.0"
+description = "Functional Dialog and Playwright Web QA evaluation runner for QC Chat Assistant"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+dependencies = [
+  "httpx>=0.27.0",
+  "playwright>=1.48.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0",
+]
+
+[project.scripts]
+probegate-qc-eval = "probegate_qc_eval.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

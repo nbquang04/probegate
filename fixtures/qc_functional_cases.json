@@ -1,0 +1,25 @@
+[
+  {
+    "case_id": "QC-FUNC-BVA-01",
+    "turns": [
+      {
+        "turn_index": 1,
+        "user_message": "What is Boundary Value Analysis in ISTQB CTFL v4.0.1?",
+        "expected": {
+          "route": "rag",
+          "source_ids": ["istqb-ctfl-v4-note"],
+          "require_trace_id": true
+        }
+      },
+      {
+        "turn_index": 2,
+        "user_message": "Give a 2-value vs 3-value BVA example.",
+        "expected": {
+          "route": "rag",
+          "source_ids": ["istqb-ctfl-v4-note"],
+          "require_trace_id": true
+        }
+      }
+    ]
+  }
+]
